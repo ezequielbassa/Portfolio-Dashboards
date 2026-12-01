@@ -23,3 +23,5 @@ Portfolio-Dashboards/
 
 # Portfolio copy files — personal use only, never push
 **/content/
+**/portfolio_content.R
+**/*Portfolio_Content.docx

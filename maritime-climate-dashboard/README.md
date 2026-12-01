@@ -84,6 +84,24 @@ Region · Department · Gender · Salary Band · Work Type · Tenure range (slid
 
 ---
 
+## Quality Assurance
+
+A 5-pillar QA audit (`qa/qa_audit.R`) was run on 2026-04-02:
+
+| Pillar | Scope |
+|---|---|
+| Data Integrity | 21 `validate` rules on ranges, categories and types · 0 duplicate employee IDs · outlier review |
+| Unit Testing | 28 / 28 tests PASS |
+| Performance Benchmarking | 8 benchmarks of the reactive data pipeline (filters, aggregations, pivots) |
+| UAT Checklist | 28 test cases across all 7 tabs, with priority and expected result |
+| Stakeholder Report | Word QA report generated with `officer` (`qa/qa_report.R`) |
+
+QA outputs are in `qa/qa_output/`:
+- `maritime_qa_report.xlsx` — validation workbook (rules, outliers, unit tests, performance, UAT, backlog)
+- `Maritime_Dashboard_QA_Report.docx` — stakeholder QA report
+
+---
+
 ## Tech Stack
 
 ### Data Generation
@@ -139,4 +157,4 @@ shiny::runApp()
 ## Author
 
 **Ezequiel Bassa** — Senior Data Scientist & Sociologist
-[ezequielbassa.com](https://ezequielbassa.com) · [github.com/ezequielbassa](https://github.com/ezequielbassa)
+[ezequielbassa.com](https://ezequielbassa.com) · [LinkedIn](https://www.linkedin.com/in/ezequielbassa) · [github.com/ezequielbassa](https://github.com/ezequielbassa)

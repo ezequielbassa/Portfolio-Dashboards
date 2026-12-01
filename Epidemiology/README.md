@@ -109,21 +109,6 @@ QA outputs are in `qa/qa_output/`:
 
 ---
 
-## Comparative Health Reports
-
-The `report/` folder contains two standalone analytical reports comparing Argentina and Mexico:
-
-| File | Description |
-|---|---|
-| `argentina_mexico_report.R` | English gender-gap health report (13 charts) |
-| `argentina_mexico_reporte_esp.R` | Spanish version with PAHO/Latin American terminology |
-| `Argentina_Mexico_Health_Report.docx` | English report output |
-| `Argentina_Mexico_Brecha_Genero_ES.docx` | Spanish report output |
-| `report_charts/` | 13 PNG charts (English) |
-| `graficos_es/` | 13 PNG charts (Spanish) |
-
----
-
 ## Repository Structure
 
 ```
@@ -131,22 +116,12 @@ Epidemiology/
 ├── app/
 │   ├── app.R                  # Shiny dashboard
 │   └── paho_clean.rds         # Preprocessed data (generated from raw CSV)
-├── content/
-│   ├── portfolio_content.R    # Framer portfolio page content generator
-│   └── PAHO_Portfolio_Content.docx
-├── qa/
-│   ├── qa_audit.R             # 5-pillar QA audit script
-│   ├── qa_report.R            # Word QA report generator
-│   └── qa_output/
-│       ├── paho_qa_report.xlsx
-│       └── PAHO_Dashboard_QA_Report.docx
-└── report/
-    ├── argentina_mexico_report.R
-    ├── argentina_mexico_reporte_esp.R
-    ├── Argentina_Mexico_Health_Report.docx
-    ├── Argentina_Mexico_Brecha_Genero_ES.docx
-    ├── report_charts/         # 13 EN charts (PNG)
-    └── graficos_es/           # 13 ES charts (PNG)
+└── qa/
+    ├── qa_audit.R             # 5-pillar QA audit script
+    ├── qa_report.R            # Word QA report generator
+    └── qa_output/
+        ├── paho_qa_report.xlsx
+        └── PAHO_Dashboard_QA_Report.docx
 ```
 
 ---
@@ -176,4 +151,4 @@ This project was developed with the assistance of **Claude Code** (Anthropic).
 ## Author
 
 **Ezequiel Bassa** — Senior Data Scientist & Sociologist
-[ezequielbassa.com](https://ezequielbassa.com) · [github.com/ezequielbassa](https://github.com/ezequielbassa)
+[ezequielbassa.com](https://ezequielbassa.com) · [LinkedIn](https://www.linkedin.com/in/ezequielbassa) · [github.com/ezequielbassa](https://github.com/ezequielbassa)
